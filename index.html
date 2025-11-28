@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>노영호의 웹사이트</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif; 
+            background: #ffffff;
+            color: #5fa16d;
+        }
+        nav {
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 15px 20px;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-size: 18px;
+            color: #2f6f3a;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #1e4b26;
+        }
+
+      
+        section {
+            padding: 120px 50px 70px;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #1e4b26;
+            text-align: center;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.7;
+        }
+        .image-box {
+            width: 100%;
+            max-width: 600px;
+            height: 220px;
+            border: 2px dashed #5fa16d;
+            border-radius: 12px;
+            margin: 30px auto; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #5fa16d;
+            font-size: 18px;
+        }
+
+        
+        .section-title {
+            color: #1e4b26;
+            font-size: 28px;
+            margin-top: 60px;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .image-card {
+            border: 1px solid #d8e9dd;
+            border-radius: 12px;
+            padding: 15px;
+            background: #ffffff;
+            text-align: center;
+            color: #2f6f3a;
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .image-card p {
+            margin-top: 12px;
+            font-size: 18px;
+            color: #5fa16d;
+        }
+.main-image-card {
+    width: 300px;         
+    height: 300px;
+    margin: 0 auto;       
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.main-image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   
+    display: block;
+}
+.life-image-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.small-img-card {
+    width: 100%;
+    height: 140px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.small-img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+    </style>
+</head>
+
+<body>
+
+    
+    <nav>
+        <ul>
+            <li><a href="#home">홈</a></li>
+            <li><a href="#life">나의 생애</a></li>
+            <li><a href="#review2025">2025 돌아보기</a></li>
+        </ul>
+    </nav>
+
+    
+    <section id="home">
+    <h1 class="main-title">노영호의 홈페이지</h1>
+<p style="text-align: center; max-width: 800px; margin: 0 auto;">
+            이곳은 제가 걸어온 길과 경험들을 소개하는 개인 공간입니다.  
+            성장 과정 속에서 배우고 느낀 것들을 기록하고, 앞으로의 방향성을 만들어 가는 여정을 담고 있습니다.
+        </p>
+
+    <div class="image-card main-image-card">
+        <img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r3076769486190872356&th=19aca337bc1ba940&view=att&disp=safe&realattid=ii_19aca336b60b8eecef01&zw&saddbat=ANGjdJ-K06iPW28w8p25l1qxHV5Lf9ew4-ANuFbDau6PPepeozdcJOTgYglBEWdnzLKKcIRqqUBxRwYY6C-ACiWNYdEfT1-nk8VgEbcZ4PkokVOrB-GFgyHeFQOTB9v3iooC32rvM1ZDjFXg91bOcw5YA0jy2dhYTZj2cKf_sC8WQUXaFLN9ZAl_Xl-xG28xaJwx_PZAujBAES8bryVEN98MQ0tnq7eGMsW2GhJrXiS5Sqyyvv7DKnl_lsIzbSHeKd6TYzO-JFJ5RAaf_dpVH7goxRhwFD_fYjWL95w5uTf2P446bqFRMUb_GeJ_EpcPenN4BG11F-aqnqfNrKD5HSKyeFSFTPZ1r6k0i8WFDjnGSfdc66HMSqZRH20nF2Hs9baS-xyu7BaIF2zGT_7RfbP1ytgarBET0aC0BQ3CK2eAWnwj7Pm9sycrLITAReWZi30djgq3comZjurbu9Zx8buni86msrECLKCJm9YgP1fCxbQRsCD1YdmlXt1lU29UNN4Ax37TZzN2FnC9KtE_2kHfkfU4egTkhej1F6lUlysMDXllebyCUAZP0hxPsTuM68rXxfZ7tQcw6u_S5eaxanmjQ1VzOLmVVTVClqVHXwPMSM4tz37a7440KEKETjVuVbn5Nw3lS7bw8wD6c9gsd9C7PUkvkL0S2ozMFN_I6PMOnwfc_ozsFwoJshzpXdiNuk_max4YwAUC3cbLfMAdWSZVFHhN4oh6lJuG8e9-U84iCYRUwEi-sC0p-XinARm9azJMVhaKeXq9v6KqnG2TbIp5f-2hQeRbo9RchF0AEULvimv5obyWevya9xZOa3NMdawQOmvGFnmzfSOsILfbotmkG8JfxjlnHzuiUYzINZpo_D-jNGONedBQBFo1WRMy14TvCntrZk8uOdUBj8e3FCXC3lYYa3CTzJZLUr2LekV-rF6CM5Cb8az9CeqMiE5P8IvMQO3HikYLQL9ioALgJ5kjAXn92ysV0tz6IFAKbCd6h3E8jBJ1rnnyRjgmy2OP_oj6uPT_1hThTIzgRcSC" alt="메인 이미지">
+      </div>
+<p> 추가 코멘트 - 2025년은 개인적으로 정말 의미가 깊었던 한해였습니다. 낯선 지역과 공간에서 새롭고 다양한 사람들을 만나고 많은 부분들에서 성장을 이루고 오래 관계를 이어가고싶은 사람들도 만나게 되었습니다. 하고싶은 공부를 해나가고 더 깊게 이 분야에 대해 알고싶다는 생각이 들게 만드는 소중한 시간들이었습니다. 앞으로 더 많은 일들을 경험하겠지만 새로운 시작이라는 의미가 담겨있는 이번 한해는 저 잊지 못할 경험으로 남을 것 같습니다.  모든 관계에 최선을 다하고 모든 상황과 기회들에 후회가 남지 않게 성장하는 사람이 되고싶다는 생각을 가지게 되었습니다. </p>
+
+</section>
+
+   
+<section id="life">
+    <h1>나의 생애</h1>
+    <p>
+        제가 살아오며 경험했던 시간들이 이 페이지에 담겨 있습니다.  
+        작은 순간들이 모여 지금의 저를 만들었고, 앞으로의 삶을 향해 나아가는 기반이 되었습니다.
+    </p>
+    <p>
+        2006. 02. 08 출생(대구광역시 북구) - 북대구 초등학교 - 성광중학교 - 성광고등학교 - 전북대학교
+    </p>
+
+    <div class="image-grid">
+        <div class="image-card">
+<img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.2&permmsgid=msg-a:r7913219186849638712&th=19acaa5982ccb1db&view=att&zw&disp=safe&saddbat=ANGjdJ-qHZ-yIRO8f4LDLiSIo4BhqylM3_0XNYXtmLFyGFRb-CkFGsTsTw4NyWMBZ-iz89RFWVnZnY_POSMvAxogYuS-IC7_IpgW8-a0NZKdR0cmZKR7T9S9WMpnAmJP_7035AJD7oALTPTOnTaJWhCHOA0Q5RiDuHE-uedjACKlhWyEV_mDQp5Xco2hVKcqflR6lGb8tXrFxSZ6dREbO5TLWZoIiAcYDM_EIwWPtOr7C7xaMPJq4VvY4M6bpMvNHoE4rLXSX5eICNcIUx_E6EHyYIaZ169WmTGAebwKSksFnGoTpcagM9qhLGHW-t78Rh8F6be8hmzw3l7MnheI0-lhLXXbMd9Uf_aoiAqmd5bnpQl3gAMiYbUFAyDGdGS4-p_0c6hsfKEeNnicjMHhiO8kF5d8zhzJgioTu9pXz2kB9OIi5FtnWT6X7QaZqaAAwq_FbNRS8Wz61B1E_aWG4FLRctVbzHdSzmgWL41oj8CeSdRbH84js_6Mwvh5Y73z30KkLAycfgu1iJ2lXqNHrbK7TPPgaRCfNHh1CICJxBrV71oPd1h6T57AEA-AGvgoZXhilVIJ9otN2L9P6fgi71_iKEvYu-EMCX-SdRciP_Zvbc0rMbBlHm_Jjc4_gERjvWsY3M-echXnoT27peyQlb7kfVI5XfbNY2dz3K7AP5-3S_GgqckGSOalpDSuWW45ABvfhJ1BNsPA6wOGw9PXP5FSPAnyr8cneQxhUz8VISXTzrnTc9mTlMXCKy341gR1JIoUkIW11lyjak8It2KrtnCG3t9m_ycOeLVvqAtut07P9zBCTRCoIQ5sIN3tJ9fr55VWT4S8wLWQMmiAwhOeMK0Gm72hcOqDYuoWb1stpR-X82FouJz-e72JvrFy3vsU9bYCNOrzoGUMTDbbVn_RJb6WYaw-E986nB3TFFDdpAZ1IKQDImu21baoOVaDxd6U4M4AUYTiF-26-K4fye3o4kqoLRMl5eYtOQlbPfTB7y1Yo_es63a0knBRRqhol173ORIiHkZBCmRKfFUCMMFj" alt=""></div>
+        <div class="image-card">
+<img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r7913219186849638712&th=19acaa5982ccb1db&view=att&disp=safe&realattid=19acaa58c02a791d4142&zw&saddbat=ANGjdJ_jcE7boKhX1H3fTSosHPvRbYCcI4eOaknvnPxjq8t8xCDMdHD6qQWNa4LFmbZfebJJTBnfxCpzDIHxmQjhNiqx00c5vSLH4oTsgaJGJNseb_lQHw0evRtGAFqDqNv1lSziuOaFYXHPFA5XsoDwNi0BxNFeqf3DSQ2GatBcXTEEpzdCUpyWifMtBWeOn8VVPEPkwkwLD1j2v54gWsJBRVG3Edl46lYEvTgIm0MCvmI_h777mDGC0acyQ84d0TOA4uHp2orVWuNgdh005Y75k8Dkd30NZzBMR_r7X7T24FHE0ERppSbex0k6Zf9Jd2fZ8XYYU5qHpPyAyr-RKbqFp1wfkN9Ye-gaVG2z-6on-XnO5Lm_WYS1XTAcu3MfCANk6WHpKqPhHqEheCAcTeFBjR4JbXMKPlcBNLKVaJ_Jq1chD7kNrkXxrDsEAJsvF2I6uQwGAR4-dwpjlIi6vk-Ozo-XCo0pTXqbPMg2QCk3jrAIv-NGD1UohydhA89BRuv7FCJkBC2iGI5-GCeMDaDc2dyl3WzkzLL1AsYNDDWz9QPUnbQ8gk5WNfy21xkBMIumWXFdFlqjCnFVoum3VJC5rIV_Ml05j7SFPLtPMRSrBK2MnOknYEcKRsdQ-bpL_qjCPOvqDnfDezUs4wK8_-zjiExCP9dO5hqIYy1XiJE15ZFNSmppL_5ZOOipbMKoZGNypv8uVjIY19PMZAUWWQmSY8IDBjwhpjr16JPBQc0tiRFaPVLQSNSZpl1j8FKQY_dEXCS-Y_Y6EHkLxNTkOQ6yiBc8pCl8oYr-Gs68T0Wc5clENhqS2YTanVBdQDMIi7gZwOet7_SdqlX9r0dLEO64XSIh5TPDWg2gQx0w8BujqO_2OSP5x_HfKr6AlnBJwftQTZaoaHddju_vnZZ1EGI9YgMd9e4ji41X-60HtJv9D-Lxa8-KH01CXANe1JqylI4rk0jPvD2Ae75WNOqXcb0gLyjmbZzBjIRlCPMwk3kH4wMucqFCrGfhGbazGFKEN8u8FOnqs621sKuk5hqe" alt=""></div>
+        <div class="image-card">
+<img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r7128350900646488417&th=19acaaaa317ce08a&view=att&disp=safe&realattid=ii_miiwjygp0&zw&saddbat=ANGjdJ-kYCZpRqviZVkkbjg6Zz1Cw4Q87nZBh_0IcOInq0YUoosX-7yG-1Rk-t_Czhny7LaXhJMB9XGTTegAsxD1O6lMqgmpln92RAZfDl8Ggq83cVg9mdFop3QVKv-pi2QfUm6VfAKHCqpRJViFZvyFl0csyaGHny7xbKyzJ3dSYMf_2WZNsfMh0bRbWTKC8XIMcrOP-SIL2bZ5vqjt-0R3YBr2j-P4Iz0Pjb-B1LKhrD9C32LsQPjRouoV45_XJPy5tup70ta6AyhHqdBRIQhm6eSJiYAvpzr7MavFC9rd40zd3OV2YpJMKO3CBHliFlBztrNC8rOqvhJ6D3zoQtIyGcPfg5_27RE2MOrX6WTaEW_0Ou2YoyM_g0WEKl6RQkgoLFszIGssJZOX1xfzcgfqvEsLq9hn2WImrJY8ceCAmv1lQQabc8sICUsfLZMQpODJcJ-cuzfq1usr3fiCPVQlI7w1GRzvW591GAHoJoJER3sgxJi0wo5yH1ERTq0mEmqPtTyltaNV3-PD1XhR249qkc9V0yOMpyK6gWPRCPBR04AA1-BUUGgGj_IKLrqhLx_RBLALwrGJsQ6AoPN7NEtObrn906WI-gLSr0f8lrPgk7anjLfZS53iqWlkbWfJZKfbw9t1Pqg53BhldyDHO0QqS-CsY3YAPdLOLoOc44WjTltyxYH3nLssd2wMED7EItKP31kh5UMUxApdCv0meJ65MYOh8I3HcWs0l4ZVafphkIqKhuMzVNlrGSNww9w6rR0NPI-utjUVPios9-lg2bHqSdkBid9DK0675N_CDpJhaDKSyQK71k8vL6835sBPKRb76OZsHnmpfsQHQPEY8IWpOg0vxXCm7mRzbqOr8uGzpYcTnwMvPTN39oj4LvpmXuU5QBIhOXRVObH0ngoutbNrvmLi-F0Fv393S07nWp8fnL5qIlNzgqOA6M9-pb344jI4OAm9IsZamf4lqsXNoXQADvE7hAE4z-9riOV8iGKNEzAuKqrVlfVljIbnIBnS58KCXCcoF2M7rMxSecxt" alt=""></div>
+        <div class="image-card">
+<img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r7717128615102705583&th=19aca67c07943568&view=att&zw&disp=safe&saddbat=ANGjdJ8TNGP9VYQk0MQVY8DUeqmicZmyqicLbSBuzhzmEDJLHgtSX42x3GA_r5k3zD9Ec_H9O-rJAecVZPkaFuUOuUguTdWBlFDtV_GIC3CiL7Ll_OnqVy3uu2sh5nqUn1aL8h0x3PlOphiyqa9loVbUdFUUHfCywhjBtyQvw7KbTmq1CjJ6epquymXKLmJfkdRsR80HlkwFkZqVETxw5VM6YXM1ff3h22QsrBN8lBGxr4sKaCeHWH3rKatNLRM6EtTx6mznwHWD6Q7jm50Cz0qyXxOg_vHBV9ZkiX_bIDFTGlFzrgniEziyugl0ScCTrgxK7ZAB3CnK4MkIjo0ztGP1GHjG1R_Da7pfEiIl_uUnFqHMzA22P6u7yk-S31tHLstTJorPrk7MXG351wB_VrUpYKMrYosy3KZytzX4TR0ekhU7S1KyESOW8ryYLKS1o39xcMiM6YdoDPC1tRU0tFJmUMFeNN_Hws46sMMh_NyymRz6FHYkbG2vyjQPi8axXpFeMdBwVfQqDBSqJJJbMRrtw4aj4faVKlOSWvW2qAjZkRsXIkHEJndLzWKfJWcPRN-nNS1mVWg62a15NJA4YtfsjVQFHlNg8Vu0a-v_fYa30U_iLrfRZkx7MLWef8eDIvg_Hlr3iX016is5j5U8-hcYoTaVcZy8xCUAtrFhcnqDYAzjGz8g-eKPNYK5aiY0RM-sW0Gko9Rtzbagrqi5o_6lYMf3c-xYy1REk56aCq_nny9NDTCMp5I72QwVvrpLa3ZWEPFZkNWMZ-joVJ-tLIO7Y4PvjEnbPYzHkHp49IwJl77Hy1jeLm3kMPYjTkanvJV9t-ntJgt0OmknbPjN5z9kS8oXeT5svsl7rDAauJYiFsz7KlgqEkv3GID0QUGf7d-r-KEXPAE01JAKzBgbtoaj4VOpndOtU4aJipt8uL5FdCQWc4ZiORNjPtf9fIiboFT58C91QIVbD7XdUGJt5rA12DlwJ9pIsE369q2pj5ZIfVMIKlaTKynFOnvvwQdpL8-2G9lLtVddo7EA-kes" alt=""></div>
+    </div>
+
+<p> 추가 코멘트 - 순서대로 유년, 초등학생, 고등학생, 현재 대학 생활 사진입니다. 여러 과정들을 지나며 성장하는 모습들에 괜스래 이상한 느낌이 들었습니다. </p>
+</section>
+
+    
+    <section id="review2025">
+        <h1>2025 한 해를 돌아보며</h1>
+        <p>
+            2025년은 많은 배움과 성장을 경험한 특별한 시간이었습니다.  
+            다양한 활동, 프로젝트, 사람들과의 만남이 제 생각을 넓히고 새로운 목표를 세우게 해주었습니다.
+        </p>
+        <p>
+            올해를 돌아보며 재밌었던 순간들, 발전한 점들을 되새기고,  
+            앞으로의 계획을 더 단단하게 만드는 시간으로 삼고자 합니다.
+        </p>
+
+       
+        <h2 class="section-title">나의 이야기 갤러리</h2>
+
+        <div class="image-grid">
+
+            <div class="image-card">
+                <img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r6420963506623759448&th=19aca486627dd0de&view=att&zw&disp=safe&saddbat=ANGjdJ9IvRz184JFtjKOHBbOtDv0zMlWvfULULqxl8tGGMDQMxxrPO3Z0YwoV5iqf5Y8Rm4-_fOdFq-POIPfKQ5wlE0sKvlrXBlGGhkTu6vw9PPYfaexBXeTDcRovAkUZjcrPT3wkE0Zi5iRAgYa6UY47Fhn5Z_1AufPjILHfvs6jvfDGFqA6yQ8wHhRscqFPl7Wi3a6rGuohiiPeO4PobljmEnvGeYvLMAkftvR2zMkhwJ2wWZWGbzh79WNTSmge69IxPUztlrH8pUiQthLNM-Jsy1i2XyGhFwY3Xp2mpuv5LmodOJTPiNmYFBzhphHE6GwJKL45PEUVCwVeKMRh9YzDSeqFua2tahD8nfO7HhIPL9rOJDVr4K1KZb2K3bz9PERQ-LH5cwdbz-2ephQk5F8d3-vWD4imEqwqbmVpUGW7rm86LnaB_0DD9TSWUmuVQLfeY6Z8ZQe4FQOQZveGGA8wxyYHV3aRBlUsLPSbRzbHGkoQMk3wJqJ1xZrCbvKrNcCZ1wqMrMTap4qyoJDv8LVDn4XSh6r5owl01C0byXjrTe179LZs_rDhlUZEMHcx897z4MeWZ-FEm_-aQxISM6eYPaJZ-PHaZx7VEkoH9NqLkTvz1_YChnNeZscEnktFjewZPY__9r_6cBR14w-qSlTwg8cVr4x6NWAzodskqpnpqbaAqfD9c0WFocsd0R211NG6NoDPvMiDyCYr0TrILaD4S_tw5d0fq2fWMJQvvaFOqPz4nxjk6gH2Q1bCFEooY1YezC2aQEsfSF-ZGvJ7rDv3grSjrAuAYBaKKu5dEZ3vQIMxnNYDAo5kMDURKV6juotNpGVdxp4KjmDmg_6eqMEy89U5q_ZLDTp1sl2s19DGqZTVgavLmAmi3X9b8NH3Ec6AOivPDqRwSM85LtVnKbb6YvsCEKG2Fg6BI1VNCvZhlYMI4L4Rdpsf3uPUl3PaKjWfY6ZIMCPh6LZSGhiDTWcsEmRm5cVxY6N7G0PUON5WxEm6y_M3LJVeKkwDqrwaKcOuHdFtDQ1yq6y00Rr" alt="학과 활동 사진">
+                <img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r7813446947909991502&th=19aca4aeee202183&view=att&zw&disp=safe&saddbat=ANGjdJ97axuAUfPFc1f1C1Z6dh7xBNzoEyzT0Posc5meccG2-3oCb5hqtmqMi69XpV2SGqq_8frXemFAx2YOkE4SsjJYLNi1KXGOYnT1t1LTClhUXV2KaelOvGLli38K9LXG37BUqwACRVDFHdxEXdiBOeclJi9s7MnVOd0b4uqiV06kwutvCQJKFwyglt-LA3eaoAdlIEt3vI3hlMk5sHIswi3uPrzfWPgn2PvS_RX5l2D4onqMDVtTx1LxJWdfTUYdxgYbFmBpPKl4CSIq4Ny56sn4Hz8wH-CNXemwz82hdH6pfMrKBEsxCaMqI2yPwJucwPFkmjlq3o6VFSjzmJwR9SJaMdGUwhqIViC1PoDDlsvlxPzscYuTgyHPadmjzFRwJR--HK1wr5d8GH2bXOdiRtz8GGzTolfy0Qfa6FxUXyj_OJjWjR1rg2j2IuDcn4RlTvBkhr_GUN1QTZYpnHQTgKNq375y56S36IeM1P5mLekf470WpICh5gdM4EbN-01qH_c8CLyWJ2pOFy1t63U1cjNeoeE1ZcfqyRDzKnUof96vW6L6TnZ8YViTCDOfZRaGpSH_118df6L6ouiHdjTn4aFbHdQZ1dfyDNcr5zyd1a1n2ntkq-36bAqIwtIOa-7hWZNxFwrRdr2zh9wwRcBCybT4qqFVc0dSxVnssRebeOQAtdT1pougBqYZo26Anc9ZJ7huXzxWBFW4eOebacsrz0ThmbgB_-j6h91LP5d8eReoiC_4_4_Cvgr7mKDGH3MEsSbDkFxMz9bjzNb7qnOSxMOYYGq_xLE4o35SYe6SJcfdPJsCmzgGoMumvbs4zhW4RupzbuWyGIfUPk2qdoVn9eGBXkoZbOD1wud3eulvwcOFLKMPaOpY4oNZA3DvB54tr-xv_Ct1-GRZWwIIOm-oWmdIfJNEjhi-ZB7kPBqzCM_9nbUZ03Aa-sM0ijF9B0lEwG11pq8FwVAqN-uI5xG8fmmnxSG-824R0qpCzGIWE6G_3ED7nabEl9RNhKW027OnVU5xDl6kv9qaBfnC" alt="학과 활동 사진">
+                <p>학과 동기들 친목활동</p>
+                <p>25학번 단체 모임과 한옥마을을 놀러갔던 사진들입니다.</p>
+                <p> 추가 코멘트 - 너무 좋은 사람들을 동기로 만나서 일년간 행복하고 별탈없는 시간을 보낼 수 있었습니다. 모두 소중하고 따뜻한 사람들이라 무탈했으면 하는 바램입니다.</p>
+            </div>
+
+            <div class="image-card">
+                <img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.2&permmsgid=msg-a:r3357651024340193087&th=19aca421a370cb5a&view=att&zw&disp=safe&saddbat=ANGjdJ_ljrOrHRaIWMp_LzVQ_QxxfKyPsF6pA-qWBkDePpiz7rYQ5bHUMdyc53YJiE--7JvJwP_BKiov_hDyWDwuLzBYFLE8rS45SabBWtewLTuFOj0HfvbQEU6nm5X2lH2u_XJWa1kN8iQya_8MaQub8xamoawdAPp7juGJUy2E1ZVafSOJbPuLe0y6wR0UB9V0mZtrHwsrpPyphpBfJtRf4kQxwCGKJb93OKJAQb367fqoRHvMjW-QWlklTyKGXHLnjKrUPPhOzHYid5FcMKqymi5g3LuBhj_cY3v_kuWA_bmLBxTEu3K1hq2VI7aN3X3uGYPn6Q46bokRhRIJIJkGYwT4sfEeMU931pkuibx9i5iFGRey9ZHTPz_I-VAO6eSCQ2xT5CtiGB-bpH-cLx3iXaxJyzWL1lnWH-e3nH0s7FBpcRPShSnXzOMiL6f3xQd54bfuHNwvdtwzNU2fNC1HJA3DkjZWihCEhgijR9EqK0CxLlCAsFhGNS39w53JFOQYZKIGk_6KI21kuwYqJmuZue7aswSDXp4qCzyCVxxdgTdh_BHeQkACJtZoQg7eEhnWAaEgf56kRZ6EJwcgnEv-fkqfNQDzGKMcgz8LVlp5shSbbmdUDAiqMDMhxKITEbzsp0qc95wJBK1fv5QQEeCrT_Pjvtz-WAGle5bGEehhLs7B82hezjW1oMd58np6U8W6oi_0_QSF3QcK5oHBo2Kti6ydxwS_froKvvkOwjkmgB8D5s5NZVAWgRpWJx8xz-Z77XLeOu1kwsIIIaGK68T8wH1JFZ0xg8pem9hRbJZdq3PImaSnn_pM9SDyzyrbMnGt41w1D36gTrOz1Qt1PcAdKaz_TsZZZp5DQOUaLY5Gx87SaCssukvAWhfVI4L3nnQFvyGevKBsbhIWUq_oSql_snEc5AOujalmt3w4IwTnDItRLHUBa0hPkrRWPhwdKPjqcXM6zWuJ-O56qTRIrcdZq_CVxdvTynYtvK3rf-nCsDGRqdWafUEqN-423jeibygfmCKbymZrqzKeyWZH" alt="거제도에서 기른 작물들">
+                <img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r3357651024340193087&th=19aca421a370cb5a&view=att&disp=safe&realattid=19aca4206dc2efa13891&zw&saddbat=ANGjdJ9uMJxkxsLbaMXG_eXLbGoWL7upWDhBrY5t67oQ6YTEFJlm-f4w-kdxA7mv1-qtmo2HO_l3jnO7CWGbuZ54wTpSce2Pz-p3CoWMSX3cYSMiBuv37YjtQ-8xo-wrf4M8smgO_vO5qCTTKdCOsbCMkTP5ua5R2AoLAdCvOZdQnMl2m2o3ZMu62iEP9wJDDHEZ2hl3wmVmA7xoys9ANQngcZD2bUOTDfQfz4E2Ajwpft5BoMHsSu3cgS2vN-tRZ8jJ16WU3RSDRymN_puERCexxtri69HfLFnty3mUwIzyLa37PPEWc4KbWdCBwMi2Fit3W1GFrarTTaGTkPJRLjCSCt_rPOeITJmeX4RV2okLs7TBhFL94Ek2Rgv7g6lkxtT48eaBEBba-fb7aFoAvJJ-ywD2mdmI6eg0HeRHcDYnbTL2kfsIyhicRhy1oweU34af57BFbIzx3mAp9EshBKrrk_Qkegl9cxoIzc-mJ7c27NIVOgcZkDCofziKEXiXMVLoaQ0zU-6NX_IX_oshQY9kzfiUlKYwkot9ybob_WRv8nDpeTmXbo6yRvc4UrXghxudgBS-79GgYjmCBEFhVz6wipOfCP4uhGUf22Gsk7ThRml4qEW4KFSyAlDGnmwgdL7LMQphwANjkY5OQPgyZIq-I7HUmXKw2A99nk2MSCZAdr7dzkFiPzwDWGkE2VNreKEA5VjZwe2YOrXKNVhHrm-OkW5Ifa8P4nE3TntYAGioKmS7tJl7T3wvtPojuVjfIe2RoK8OTDGn5P_WSLDjaDp5O_-qZnahHMjyxoVsbag5o-KzJ1aQYlWLtrGl_h_Nw-lANTx_8MxNyyLfDo9WZOT_n5uriQoGlTTY1tdfFt7LxKL0kmpFm2PDbTWmfb4Cmz4FuPzOQw8YEAe6nI6j7oHcUK7sG5GO57AXeEKgls2AhZGwYNKczShP3dwK702EchCG7nBDHeYbeJrt29V1S-cr6AxIHWMSmGfjKuGqGcRbQbP3CNKdmzju_Hn64TplmhwFWoqqsCdx6CAM66g9" alt="거제도에서 기른 작물들">
+                <p>거제도에서 기른 작물들</p>
+                <p> 거제도 둔덕리의 별장의 마당에서 기르고 수확한 작물들입니다.</p>
+            </div>
+
+            <div class="image-card">
+               <img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r-3194539301556247722&th=19aca212d96183ef&view=att&zw&disp=safe&saddbat=ANGjdJ9CbBt6LQpQd2RvNz3Tubl14LRBBo1s9xKoPxl81x_OFiQcHh2vsyu9vm8uY9X_ti-zUQfd0EO3pcDBAPxcbqdbc_BG70n9RyuAlDe6o2B4Zv2kFMyyVWcLwK0JlNFNnrS4cKS-dibXWoVEm-mCXK85ALUnXSqB-rXIy-A7GpRxLpkOLOqshwAIAsm3fT_8aEVMELdyzMUUnewibop_r_hirMOGalbaOohKiRH1yE2MjKtZtVnpEGZptbgh8BAm2qqsiCZcPDqcJ0uEdm_qLHumRBmOKP6uRpMbFBUAFUTD3Mc9dlr6sZgQIs7-4zwazaAdRadnLDv-NUjOV5eexNRG8JRqhjaHXKKbAMrswGv_AiIp-FbgLpg1Xd0ENzWEDvAmqRlD21VdZHR7YB9Ey9H9pG_kFp6P0HKmVnFe_yOtONszcwwrfZ2hG3VafpAG5cMJTG8-1TL03KGoUgrqfw5Jdr3_qRwpfwYeU2Lkci0OX2A3Vu2GmB4SVSZIPmO1EO1QRzkH0Mj7ATe3vRux95Kr0ad5v0Duv_cCFwiLahjDGdVSe9ajSjAoAMSpv9uqB5h4qQyBxNV-bGsrWo6yO1gdRvucroC5wV44QebGiXl5eS8MMrbhieZxgTRLyRTy7rFDV8629KxYuYjRdBKw0-7UAqjjpx17eItzt0Gh5KJSOI_-r1BKpagoOUKb95UcXzXvSD48MdatS-OZMPORyOS0t1svHhPJycMTgDEwRiWgmfNvRwT2YGLjFw6unEnieitH_CgglR-_0pkkOQiemWSnq3G8mcQRX80kUHc8X1CNpKId153mxh3OpIgYmpKCNTNU_OrI2iDUjKSAYnKIvLmPl0Dz8tzHYG2HGVP1BpLYXGbM1NsUZ8Jtqw3Z84dEDwP5EeJUhLBuDI0YuHNLgbF-gssIS5zGmEJZ6XJeoL6oaIaTPFPqnzf5pzg2-w434bmRFVu9UwUBIrB1gNBqBeYycicPLLuZ9qkXEUdoJ_uZS0lufrcqglOqfVKXnZHaL_h8u0IQ9Sqc-daU" alt="빅데이터 캠프 이미지">
+               <img src="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=1c71d1ece7&attid=0.1&permmsgid=msg-a:r-815573824458356389&th=19aca2386ad759f4&view=att&disp=safe&realattid=ii_19aca237554745259f11&zw&saddbat=ANGjdJ-lX01YJir1jyQECOFtrNn-rxJSX4FhdaVCtc1w3IRg7xQR525Md2-AAORdW6q8c8KS-4Klfd9ObRHVC2SNRTci2YFeE95oj9kYwUtRGOPNmxb1x8XFEsful3nyDZqbGTS-6KD_6u1fPQbZ-Fo0xxe2P41AwxQ4cRMGLhgjF5M_AqOCiTDf2eOULZh94ZCxQbNALzIk8gOoqJ369_hnKCGuN6O3Vzj8lcvcP3g8HRkY3igIU9OsSnLKUjqflSs_jJetUH7ISpF7nEF0L3Y0cGI-u1cqpPlYvIwRRaNr2Gp5jiL8PymrcekdWgkhnlCKCgJhJ-2b_tye3URtHmR6xCwxapmH0khziK6g1xCNhM-S-PWvA5IguEt9ZAVWN2AeXIDe1zoXdvfjqCsr2I9yfq9nySz9ujiRnSAO9V9L5uQngvxWfViksdXADCgr9p8xbgC6wOLEboBrLJLYR1t291rqCJ-45Lm08Z5YWu0QuOSn1ePzrRYZaV3fc4YD0UKuK_tgKj-P9z1JTu7Z-lEi8vjepRV-JBs4-t31xOKkowRhWNL6Y9HTflDrtunE1xaBc00--CdYk0i9VhTjigWhsZVhjjS0h4F4utNV_T6k-ji7TYA14S0W4XmxQsd-uDwdznWkc7QTOLxO4Yr07H9w-3YtBA05YLNCRmiIlUHJRD5hwQ7_URod6h9Z13CywQ8v1vfcPbTuGhmpt55dbOREPxEcSArFGQZvQus3-h2v4wFCBpJGD02myX3V5aa_Lk8W29v2lUIsub4w-qtDdmO7KBFOaAIeXLfrWp0x9DwogEJlLfxnXGWoBVMS4IJ4vd-bgoIQBNZCxXR0ZYueYjte3EuSzghoqzL7doxxfAOpFzzGOXjlWA1UzJMZ0t1XuRijvvIye-jmy4CDFtHJmANAbqcOjGovGhXdVcD_RZivBGMt2Z2BWuAFpcCtzY3730STRU9r6QZQKCRXpZWJEquY3tOlBV2-tBj_NcuNHwfFeGumSM-XWn3whlWQ27EdTZNntsgJASWh1RmfqqqX" alt="빅데이터 캠프 이미지">
+                <p>빅데이터 사업단 캠프</p>
+                <p> 2025.11.27~2025.11.28 진행된 빅데이터 사업단 캠프에서 간 6000평 규모의 온실과 숙소 앞 바다의 모습입니다.</p>
+                <p> 추가 코멘트 - 진행했던 특강들, 모든 활동들이 뜻깊은 순간들이었습니다. 2일간의 일정에서 많은 것들을 배웠고 선배들의 활동들을 보고 들으며 저만의 가치관을 형성하는 소중한 시간들이었습니다. </p>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
